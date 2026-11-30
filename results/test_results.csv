@@ -1,0 +1,4 @@
+model,test set,precision,recall,mAP50,mAP50-95
+final_100ep_v2,scut_b,0.938,0.912,0.962,0.568
+final_100ep_v2,crohd,0.774,0.739,0.749,0.212
+final_100ep_v2,rpee,0.856,0.68,0.758,0.412
